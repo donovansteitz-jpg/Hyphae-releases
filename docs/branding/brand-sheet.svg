@@ -1,0 +1,149 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hyphae brand identity sheet">
+  <defs>
+    <linearGradient id="sheetBg" x1="0" y1="0" x2="1600" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A1F19"/><stop offset="0.5" stop-color="#071713"/><stop offset="1" stop-color="#040D0B"/>
+    </linearGradient>
+    <radialGradient id="sheetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 160) rotate(45) scale(720)">
+      <stop offset="0" stop-color="#37E5B5" stop-opacity="0.16"/><stop offset="1" stop-color="#37E5B5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#sheetBg)"/>
+  <rect width="1600" height="1200" fill="url(#sheetGlow)"/>
+
+  <text x="80" y="86" font-family="Manrope" font-size="18" font-weight="600" letter-spacing="4" fill="#5FF5D2">BRAND IDENTITY</text>
+  <text x="78" y="184" font-family="Manrope" font-size="104" font-weight="800" letter-spacing="-3" fill="#F2F8F4">Hyphae</text>
+  <text x="82" y="234" font-family="Manrope" font-size="30" font-weight="500" fill="#9BB8AE">A living network for your music.</text>
+  <text x="1520" y="86" text-anchor="end" font-family="Manrope" font-size="18" font-weight="600" letter-spacing="2" fill="#9BB8AE">VERSION 1.0 · 2026</text>
+  <line x1="80" y1="276" x2="1520" y2="276" stroke="#1D3A31" stroke-width="2"/>
+
+  <!-- Logo card -->
+  <rect x="80" y="308" width="1440" height="292" rx="26" fill="#0C1E19" stroke="#1D3A31" stroke-width="2"/>
+  <text x="116" y="356" font-family="Manrope" font-size="17" font-weight="600" letter-spacing="3" fill="#5FF5D2">01 — LOGO</text>
+  <g transform="translate(122 388) scale(0.29)">
+  <title id="hyphaeIconTitle">Hyphae</title>
+  <desc id="hyphaeIconDesc">A mint and lime mycelium that forms the letter H, with amber spore tips.</desc>
+  <defs>
+    <linearGradient id="hyphaeBackground" x1="56" y1="36" x2="460" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0C241E"/>
+      <stop offset="0.55" stop-color="#071713"/>
+      <stop offset="1" stop-color="#040D0B"/>
+    </linearGradient>
+    <linearGradient id="hyphaeFilament" x1="126" y1="112" x2="392" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5FF5D2"/>
+      <stop offset="0.52" stop-color="#93F0A6"/>
+      <stop offset="1" stop-color="#D5FB6C"/>
+    </linearGradient>
+    <radialGradient id="hyphaeGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 250) rotate(90) scale(196)">
+      <stop offset="0" stop-color="#37E5B5" stop-opacity="0.34"/>
+      <stop offset="0.62" stop-color="#37E5B5" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#37E5B5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded app tile -->
+  <rect width="512" height="512" rx="116" fill="url(#hyphaeBackground)"/>
+  <circle cx="256" cy="250" r="196" fill="url(#hyphaeGlow)"/>
+
+  <!-- Two branching hyphae form the letter H -->
+  <path d="M170 388C152 332 184 296 172 250C160 206 150 168 162 126" stroke="url(#hyphaeFilament)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M342 388C360 332 328 296 340 250C352 206 362 168 350 126" stroke="url(#hyphaeFilament)" stroke-width="34" stroke-linecap="round"/>
+
+  <!-- The crossbar is a soft sound wave -->
+  <path d="M174 256C202 256 206 220 234 220C258 220 258 292 282 292C306 292 310 256 338 256" stroke="url(#hyphaeFilament)" stroke-width="26" stroke-linecap="round"/>
+
+  <!-- Side branches -->
+  <path d="M158 184C140 168 126 154 112 140" stroke="url(#hyphaeFilament)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M166 332C146 344 130 358 114 374" stroke="url(#hyphaeFilament)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M354 184C372 168 386 154 400 140" stroke="url(#hyphaeFilament)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M346 332C366 344 382 358 398 374" stroke="url(#hyphaeFilament)" stroke-width="20" stroke-linecap="round"/>
+
+  <!-- Amber spore tips -->
+  <circle cx="105" cy="133" r="18" fill="#FFC66D"/>
+  <circle cx="107" cy="381" r="18" fill="#FFC66D"/>
+  <circle cx="407" cy="133" r="18" fill="#FFC66D"/>
+  <circle cx="405" cy="381" r="18" fill="#FFC66D"/>
+</g>
+  <text x="306" y="486" font-family="Manrope" font-size="88" font-weight="800" letter-spacing="-2" fill="#F2F8F4">Hyphae</text>
+  <text x="310" y="536" font-family="Manrope" font-size="21" font-weight="500" fill="#9BB8AE">Primary lockup: app tile with the Manrope ExtraBold wordmark.</text>
+  <line x1="1010" y1="352" x2="1010" y2="556" stroke="#1D3A31" stroke-width="2"/>
+  
+  <g transform="translate(1036 388) scale(0.29)">
+    <defs>
+      <linearGradient id="fil2" x1="126" y1="112" x2="392" y2="404" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#5FF5D2"/><stop offset="0.52" stop-color="#93F0A6"/><stop offset="1" stop-color="#D5FB6C"/>
+      </linearGradient>
+    </defs>
+    <path d="M170 388C152 332 184 296 172 250C160 206 150 168 162 126" stroke="url(#fil2)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M342 388C360 332 328 296 340 250C352 206 362 168 350 126" stroke="url(#fil2)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M174 256C202 256 206 220 234 220C258 220 258 292 282 292C306 292 310 256 338 256" stroke="url(#fil2)" stroke-width="26" stroke-linecap="round"/>
+    <path d="M158 184C140 168 126 154 112 140" stroke="url(#fil2)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M166 332C146 344 130 358 114 374" stroke="url(#fil2)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M354 184C372 168 386 154 400 140" stroke="url(#fil2)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M346 332C366 344 382 358 398 374" stroke="url(#fil2)" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="105" cy="133" r="18" fill="#FFC66D"/><circle cx="107" cy="381" r="18" fill="#FFC66D"/>
+    <circle cx="407" cy="133" r="18" fill="#FFC66D"/><circle cx="405" cy="381" r="18" fill="#FFC66D"/>
+  </g>
+  <text x="1208" y="486" font-family="Manrope" font-size="26" font-weight="600" fill="#F2F8F4">Symbol</text>
+  <text x="1208" y="522" font-family="Manrope" font-size="19" font-weight="500" fill="#9BB8AE">Two hyphae form an H.</text>
+  <text x="1208" y="550" font-family="Manrope" font-size="19" font-weight="500" fill="#9BB8AE">A sound wave is the crossbar.</text>
+
+  <!-- Colour card -->
+  <rect x="80" y="624" width="1440" height="292" rx="26" fill="#0C1E19" stroke="#1D3A31" stroke-width="2"/>
+  <text x="116" y="660" font-family="Manrope" font-size="17" font-weight="600" letter-spacing="3" fill="#5FF5D2">02 — COLOUR</text>
+  <g>
+    <rect x="122" y="682" width="180" height="112" rx="18" fill="#071713" stroke="#2B4A40" stroke-width="2"/>
+    <text x="122" y="818" font-family="Manrope" font-size="21" font-weight="600" fill="#F2F8F4">Forest Ink</text>
+    <text x="122" y="848" font-family="Manrope" font-size="18" font-weight="500" fill="#5FF5D2">#071713</text>
+    <text x="122" y="874" font-family="Manrope" font-size="17" font-weight="500" fill="#9BB8AE">Background</text>
+  </g><g>
+    <rect x="318" y="682" width="180" height="112" rx="18" fill="#0C241E" stroke="#2B4A40" stroke-width="2"/>
+    <text x="318" y="818" font-family="Manrope" font-size="21" font-weight="600" fill="#F2F8F4">Deep Bark</text>
+    <text x="318" y="848" font-family="Manrope" font-size="18" font-weight="500" fill="#5FF5D2">#0C241E</text>
+    <text x="318" y="874" font-family="Manrope" font-size="17" font-weight="500" fill="#9BB8AE">Surfaces</text>
+  </g><g>
+    <rect x="514" y="682" width="180" height="112" rx="18" fill="#5FF5D2" stroke="#2B4A40" stroke-width="2"/>
+    <text x="514" y="818" font-family="Manrope" font-size="21" font-weight="600" fill="#F2F8F4">Hypha Mint</text>
+    <text x="514" y="848" font-family="Manrope" font-size="18" font-weight="500" fill="#5FF5D2">#5FF5D2</text>
+    <text x="514" y="874" font-family="Manrope" font-size="17" font-weight="500" fill="#9BB8AE">Primary accent</text>
+  </g><g>
+    <rect x="710" y="682" width="180" height="112" rx="18" fill="#D5FB6C" stroke="#2B4A40" stroke-width="2"/>
+    <text x="710" y="818" font-family="Manrope" font-size="21" font-weight="600" fill="#F2F8F4">Spore Lime</text>
+    <text x="710" y="848" font-family="Manrope" font-size="18" font-weight="500" fill="#5FF5D2">#D5FB6C</text>
+    <text x="710" y="874" font-family="Manrope" font-size="17" font-weight="500" fill="#9BB8AE">Secondary accent</text>
+  </g><g>
+    <rect x="906" y="682" width="180" height="112" rx="18" fill="#FFC66D" stroke="#2B4A40" stroke-width="2"/>
+    <text x="906" y="818" font-family="Manrope" font-size="21" font-weight="600" fill="#F2F8F4">Amber Tip</text>
+    <text x="906" y="848" font-family="Manrope" font-size="18" font-weight="500" fill="#5FF5D2">#FFC66D</text>
+    <text x="906" y="874" font-family="Manrope" font-size="17" font-weight="500" fill="#9BB8AE">Highlight</text>
+  </g><g>
+    <rect x="1102" y="682" width="180" height="112" rx="18" fill="#F2F8F4" stroke="#2B4A40" stroke-width="2"/>
+    <text x="1102" y="818" font-family="Manrope" font-size="21" font-weight="600" fill="#F2F8F4">Mist</text>
+    <text x="1102" y="848" font-family="Manrope" font-size="18" font-weight="500" fill="#5FF5D2">#F2F8F4</text>
+    <text x="1102" y="874" font-family="Manrope" font-size="17" font-weight="500" fill="#9BB8AE">Primary text</text>
+  </g><g>
+    <rect x="1298" y="682" width="180" height="112" rx="18" fill="#9BB8AE" stroke="#2B4A40" stroke-width="2"/>
+    <text x="1298" y="818" font-family="Manrope" font-size="21" font-weight="600" fill="#F2F8F4">Lichen</text>
+    <text x="1298" y="848" font-family="Manrope" font-size="18" font-weight="500" fill="#5FF5D2">#9BB8AE</text>
+    <text x="1298" y="874" font-family="Manrope" font-size="17" font-weight="500" fill="#9BB8AE">Secondary text</text>
+  </g>
+
+  <!-- Typography card -->
+  <rect x="80" y="940" width="700" height="220" rx="26" fill="#0C1E19" stroke="#1D3A31" stroke-width="2"/>
+  <text x="116" y="990" font-family="Manrope" font-size="17" font-weight="600" letter-spacing="3" fill="#5FF5D2">03 — TYPOGRAPHY</text>
+  <text x="116" y="1096" font-family="Manrope" font-size="92" font-weight="800" letter-spacing="-2" fill="#F2F8F4">Aa</text>
+  <text x="284" y="1056" font-family="Manrope" font-size="36" font-weight="600" fill="#F2F8F4">Manrope</text>
+  <text x="284" y="1092" font-family="Manrope" font-size="20" font-weight="500" fill="#9BB8AE">ExtraBold 800 for the wordmark and headings.</text>
+  <text x="284" y="1122" font-family="Manrope" font-size="20" font-weight="500" fill="#9BB8AE">Medium 500 and SemiBold 600 for the interface.</text>
+
+  <!-- Voice card -->
+  <rect x="820" y="940" width="700" height="220" rx="26" fill="#0C1E19" stroke="#1D3A31" stroke-width="2"/>
+  <text x="856" y="990" font-family="Manrope" font-size="17" font-weight="600" letter-spacing="3" fill="#5FF5D2">04 — VOICE</text>
+  <circle cx="864" cy="1032" r="5" fill="#5FF5D2"/>
+  <text x="884" y="1040" font-family="Manrope" font-size="23" font-weight="500" fill="#F2F8F4"><tspan font-weight="600">Rooted.</tspan> Local-first and private.</text>
+  <circle cx="864" cy="1074" r="5" fill="#D5FB6C"/>
+  <text x="884" y="1082" font-family="Manrope" font-size="23" font-weight="500" fill="#F2F8F4"><tspan font-weight="600">Connected.</tspan> Library, devices and friends.</text>
+  <circle cx="864" cy="1116" r="5" fill="#FFC66D"/>
+  <text x="884" y="1124" font-family="Manrope" font-size="23" font-weight="500" fill="#F2F8F4"><tspan font-weight="600">Alive.</tspan> A visualizer that moves with the music.</text>
+
+  <text x="80" y="1190" font-family="Manrope" font-size="16" font-weight="500" fill="#5F8578">LUDUS Software LLC · Hyphae brand kit · docs/BRANDING.md</text>
+</svg>

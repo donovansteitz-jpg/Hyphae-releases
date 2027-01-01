@@ -1,0 +1,20 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hyphae mark">
+  <defs>
+    <linearGradient id="fil" x1="126" y1="112" x2="392" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5FF5D2"/>
+      <stop offset="0.52" stop-color="#93F0A6"/>
+      <stop offset="1" stop-color="#D5FB6C"/>
+    </linearGradient>
+  </defs>
+  <path d="M170 388C152 332 184 296 172 250C160 206 150 168 162 126" stroke="url(#fil)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M342 388C360 332 328 296 340 250C352 206 362 168 350 126" stroke="url(#fil)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M174 256C202 256 206 220 234 220C258 220 258 292 282 292C306 292 310 256 338 256" stroke="url(#fil)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M158 184C140 168 126 154 112 140" stroke="url(#fil)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M166 332C146 344 130 358 114 374" stroke="url(#fil)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M354 184C372 168 386 154 400 140" stroke="url(#fil)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M346 332C366 344 382 358 398 374" stroke="url(#fil)" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="105" cy="133" r="18" fill="#FFC66D"/>
+  <circle cx="107" cy="381" r="18" fill="#FFC66D"/>
+  <circle cx="407" cy="133" r="18" fill="#FFC66D"/>
+  <circle cx="405" cy="381" r="18" fill="#FFC66D"/>
+</svg>

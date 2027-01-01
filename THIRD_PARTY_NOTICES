@@ -1,0 +1,31 @@
+Hyphae Third-Party Notices
+
+Hyphae is proprietary software of LUDUS Software LLC. The installers include
+the third-party components listed below. Each component remains subject to its
+own license. This file does not change those licenses.
+
+- deemix (downloader engine) — GNU General Public License v3.0 or later.
+  Source: https://gitlab.com/remixdev/deemix-py
+- yt-dlp (web video downloader) — The Unlicense.
+  Source: https://github.com/yt-dlp/yt-dlp
+- FFmpeg and FFprobe — GNU General Public License and GNU Lesser General Public
+  License, depending on the build and enabled libraries. The Windows, macOS and
+  Linux builds used by Hyphae are GPL builds. Source and license details:
+  https://ffmpeg.org/legal.html and https://ffmpeg.org/download.html
+- Electron and Chromium — MIT License and BSD-style licenses. The Electron
+  runtime also includes the Chromium open-source notices, available in the
+  application's LICENSES.chromium.html file where applicable.
+- Node.js — MIT License. https://nodejs.org/
+- Python — PSF License Agreement. https://www.python.org/
+- PyInstaller — GNU General Public License v2.0 with a bootloader exception.
+  https://pyinstaller.org/
+- Butterchurn and butterchurn-presets — MIT License.
+  https://github.com/jberg/butterchurn
+- React and React DOM — MIT License. https://react.dev/
+- Express and its dependencies — MIT License. https://expressjs.com/
+- Vite, esbuild, Rollup and TypeScript — MIT License and Apache-2.0 License.
+- electron-builder — MIT License. https://www.electron.build/
+
+Other transitive dependencies keep the licenses included in their packages.
+For source copies or license texts for third-party components, use the project
+links above or contact LUDUS Software LLC.

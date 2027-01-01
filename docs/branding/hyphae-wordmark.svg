@@ -1,0 +1,48 @@
+<svg width="600" height="200" viewBox="0 0 600 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hyphae">
+  
+  <g transform="translate(16 22) scale(0.305)">
+  <title id="hyphaeIconTitle">Hyphae</title>
+  <desc id="hyphaeIconDesc">A mint and lime mycelium that forms the letter H, with amber spore tips.</desc>
+  <defs>
+    <linearGradient id="hyphaeBackground" x1="56" y1="36" x2="460" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0C241E"/>
+      <stop offset="0.55" stop-color="#071713"/>
+      <stop offset="1" stop-color="#040D0B"/>
+    </linearGradient>
+    <linearGradient id="hyphaeFilament" x1="126" y1="112" x2="392" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5FF5D2"/>
+      <stop offset="0.52" stop-color="#93F0A6"/>
+      <stop offset="1" stop-color="#D5FB6C"/>
+    </linearGradient>
+    <radialGradient id="hyphaeGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 250) rotate(90) scale(196)">
+      <stop offset="0" stop-color="#37E5B5" stop-opacity="0.34"/>
+      <stop offset="0.62" stop-color="#37E5B5" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#37E5B5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded app tile -->
+  <rect width="512" height="512" rx="116" fill="url(#hyphaeBackground)"/>
+  <circle cx="256" cy="250" r="196" fill="url(#hyphaeGlow)"/>
+
+  <!-- Two branching hyphae form the letter H -->
+  <path d="M170 388C152 332 184 296 172 250C160 206 150 168 162 126" stroke="url(#hyphaeFilament)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M342 388C360 332 328 296 340 250C352 206 362 168 350 126" stroke="url(#hyphaeFilament)" stroke-width="34" stroke-linecap="round"/>
+
+  <!-- The crossbar is a soft sound wave -->
+  <path d="M174 256C202 256 206 220 234 220C258 220 258 292 282 292C306 292 310 256 338 256" stroke="url(#hyphaeFilament)" stroke-width="26" stroke-linecap="round"/>
+
+  <!-- Side branches -->
+  <path d="M158 184C140 168 126 154 112 140" stroke="url(#hyphaeFilament)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M166 332C146 344 130 358 114 374" stroke="url(#hyphaeFilament)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M354 184C372 168 386 154 400 140" stroke="url(#hyphaeFilament)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M346 332C366 344 382 358 398 374" stroke="url(#hyphaeFilament)" stroke-width="20" stroke-linecap="round"/>
+
+  <!-- Amber spore tips -->
+  <circle cx="105" cy="133" r="18" fill="#FFC66D"/>
+  <circle cx="107" cy="381" r="18" fill="#FFC66D"/>
+  <circle cx="407" cy="133" r="18" fill="#FFC66D"/>
+  <circle cx="405" cy="381" r="18" fill="#FFC66D"/>
+</g>
+  <text x="198" y="128" font-family="Manrope, 'Segoe UI', system-ui, sans-serif" font-size="106" font-weight="800" letter-spacing="-2" fill="#F2F8F4">Hyphae</text>
+</svg>
